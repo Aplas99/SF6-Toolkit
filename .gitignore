@@ -1,0 +1,11 @@
+# Build artifacts
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.dll.old
+native/*.exe
+
+# Test scratch output
+tests/.tmp_data/
